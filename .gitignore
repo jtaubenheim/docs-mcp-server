@@ -1,0 +1,7 @@
+cd ~/projects/docs-mcp-server
+cat << 'EOF' > .gitignore
+node_modules/
+dist/
+.DS_Store
+*.log
+EOF

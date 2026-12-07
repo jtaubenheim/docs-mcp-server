@@ -54,6 +54,7 @@ Verify tools and resources interactively in your browser before connecting an ID
 ```bash
 npx @modelcontextprotocol/inspector@latest npx tsx src/index.ts
 ```
+<img width="3826" height="1855" alt="image" src="https://github.com/user-attachments/assets/5be02e26-c6c3-455f-a879-118752e25a1a" />
 
 ---
 
